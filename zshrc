@@ -159,7 +159,7 @@ if has cargo; then
   alias cob='cargo +nightly bench --all-features'
   alias cod='cargo doc --all-features --no-deps --open'
   alias cof='cargo fmt'
-  alias col='cargo clippy --all-features'
+  alias col='cargo clippy --all-features --all-targets'
   alias cot='cargo test --all-features -- --include-ignored'
   alias cou='cargo update'
 
