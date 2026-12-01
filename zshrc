@@ -84,6 +84,8 @@ fi
 
 if is darwin && has neovide; then
   alias v=neovide
+elif has nvim; then
+  alias v=nvim
 elif is darwin && has mvim; then
   alias v=mvim
 else
