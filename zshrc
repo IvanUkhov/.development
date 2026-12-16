@@ -188,8 +188,8 @@ if has kubectl; then
   alias k=kubectl
 fi
 
-if has terraform; then
-  alias t=terraform
+if has tofu; then
+  alias t=tofu
 fi
 
 # ------------------------------------------------------------------------------
